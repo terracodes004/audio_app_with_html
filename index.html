@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img class="m" src="mike and eleven.jpg" alt="">
+    <div class="body">
+    <div class="card">
+        <img src="mike and eleven.jpg">
+        <div class="info">
+            <p id="name">Pentatonix_-_When_The_Party_Is_Over_CeeNaija.com_.mp3</p>
+            <p id="progress">0:00 </p><p>/ 3:11 |<b> 🔊 </b><input type="number" value="100" title="volume" style="width: 1cm;" min="0", max="100" onchange="
+            music.volume = this.value/100
+            "> | <button onclick="
+            if(music.loop){
+                music.loop = false
+            }else{
+                music.loop = true
+            }
+            ">🔁</button></p>
+            <div class="img">
+                <input id="hh" type="range" value="0" min="0" max="100" onmousedown="clearInterval(pp)" onchange="
+                    music.pause()
+                    clearInterval(pp)
+                    music.currentTime = (Number(this.value)/100)*music.duration
+                    music.play()  
+                    ">
+                <button id="jj" onclick="play()" autofocus>▶️</button>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
